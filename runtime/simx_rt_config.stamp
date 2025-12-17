@@ -1,0 +1,1 @@
+-std=c++17 -Wall -Wextra -Wfatal-errors -fPIC -Wno-maybe-uninitialized -I/home/gugugu2404/research/gpgpu/vortex/runtime/include -I../common -I/home/gugugu2404/research/gpgpu/vortex/hw -I/home/gugugu2404/research/gpgpu/vortex/sim/simx -I/home/gugugu2404/research/gpgpu/vortex/sim/common -I/home/gugugu2404/research/gpgpu/vortex/runtime/common -DXLEN_32  -O2 -DNDEBUG

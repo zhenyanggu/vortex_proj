@@ -1,0 +1,5 @@
+main.o: \
+ /home/gugugu2404/research/gpgpu/vortex/tests/regression/kernel_locality/main.cpp \
+ /home/gugugu2404/research/gpgpu/vortex/runtime/include/vortex.h \
+ /home/gugugu2404/research/gpgpu/vortex/hw/VX_config.h \
+ /home/gugugu2404/research/gpgpu/vortex/tests/regression/kernel_locality/common.h
